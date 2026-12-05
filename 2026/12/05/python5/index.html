@@ -1,0 +1,340 @@
+<!DOCTYPE html><html lang="en" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>post | 今天是太阳雨</title><meta name="author" content="sylvia"><meta name="copyright" content="sylvia"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="匿名函数使用 lambda 来创建匿名函数 意即不再使用 def 语句这样标准的形式定义一个函数。  lambda 只是一个表达式，函数体比 def 简单很多  语法eg.设置参数 a 加上 10: 12345x &#x3D; lambda a : a + 10print(x(5))​&#96;&#96;&#96;15​&#96;&#96;&#96;  以下实例匿名函数设置两个参数： 123456789# 可写函数说明sum &#x3D; lambda arg1,">
+<meta property="og:type" content="article">
+<meta property="og:title" content="post">
+<meta property="og:url" content="https://suya7777777.github.io/2026/12/05/python5/index.html">
+<meta property="og:site_name" content="今天是太阳雨">
+<meta property="og:description" content="匿名函数使用 lambda 来创建匿名函数 意即不再使用 def 语句这样标准的形式定义一个函数。  lambda 只是一个表达式，函数体比 def 简单很多  语法eg.设置参数 a 加上 10: 12345x &#x3D; lambda a : a + 10print(x(5))​&#96;&#96;&#96;15​&#96;&#96;&#96;  以下实例匿名函数设置两个参数： 123456789# 可写函数说明sum &#x3D; lambda arg1,">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://suya7777777.github.io/img/avatar.png">
+<meta property="article:published_time" content="2026-12-05T01:28:55.000Z">
+<meta property="article:modified_time" content="2026-12-05T12:45:27.229Z">
+<meta property="article:author" content="sylvia">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://suya7777777.github.io/img/avatar.png"><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "post",
+  "url": "https://suya7777777.github.io/2026/12/05/python5/",
+  "image": "https://suya7777777.github.io/img/avatar.png",
+  "datePublished": "2026-12-05T01:28:55.000Z",
+  "dateModified": "2026-12-05T12:45:27.229Z",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "sylvia",
+      "url": "https://suya7777777.github.io"
+    }
+  ]
+}</script><link rel="shortcut icon" href="/img/favicon.png"><link rel="canonical" href="https://suya7777777.github.io/2026/12/05/python5/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css?v=5.7.2"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        try {
+          const data = { value }
+
+          if (ttl != null) {
+            data.expiry = Date.now() + ttl * 86400000
+          }
+
+          localStorage.setItem(key, JSON.stringify(data))
+        } catch (e) {
+          console.error(e)
+        }
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return
+
+        try {
+          const data = JSON.parse(itemStr)
+
+          if (data.expiry && Date.now() > data.expiry) {
+            localStorage.removeItem(key)
+            return
+          }
+
+          return data.value
+        } catch {
+          localStorage.removeItem(key)
+        }
+      }
+    }
+
+    const scriptCache = new Map()
+    const cssCache = new Map()
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => {
+        if (scriptCache.has(url)) {
+          return scriptCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const script = document.createElement('script')
+
+          script.src = url
+          script.async = true
+
+          for (const key in attr) {
+            script.setAttribute(key, attr[key])
+          }
+
+          script.onload = resolve
+          script.onerror = reject
+
+          document.head.appendChild(script)
+        })
+
+        scriptCache.set(url, promise)
+
+        return promise
+      },
+      getCSS: (url, id) => {
+        if (cssCache.has(url)) {
+          return cssCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const link = document.createElement('link')
+
+          link.rel = 'stylesheet'
+          link.href = url
+
+          if (id) {
+            link.id = id
+          }
+
+          link.onload = resolve
+          link.onerror = reject
+
+          document.head.appendChild(link)
+        })
+
+        cssCache.set(url, promise)
+
+        return promise
+      },
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!false && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const metaThemeColor = document.querySelector('meta[name="theme-color"]')
+      const activateDarkMode = () => {
+        document.documentElement.dataset.theme = 'dark'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', '#0d0d0d')
+        }
+      }
+      const activateLightMode = () => {
+        document.documentElement.dataset.theme = 'light'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', '#ffffff')
+        }
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
+        
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: undefined,
+  translate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":false,"highlightMacStyle":false},
+  copy: {
+    success: 'Copy Successful',
+    error: 'Copy Failed',
+    noSupport: 'Browser Not Supported'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  dateSuffix: {
+    just: 'Just now',
+    min: 'minutes ago',
+    hour: 'hours ago',
+    day: 'days ago',
+    month: 'months ago'
+  },
+  copyright: undefined,
+  lightbox: 'null',
+  Snackbar: undefined,
+  infinitegrid: {
+    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid@4.13.1/dist/infinitegrid.min.js',
+    buttonText: 'Load More'
+  },
+  isPhotoFigcaption: false,
+  islazyloadPlugin: true,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: 'post',
+  isHighlightShrink: false,
+  isToc: true,
+  pageType: 'post'
+}</script><meta name="generator" content="Hexo 8.1.2"></head><body><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/avatar.png" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">Articles</div><div class="length-num">8</div></a><a href="/tags/"><div class="headline">Tags</div><div class="length-num">2</div></a><a href="/categories/"><div class="headline">Categories</div><div class="length-num">0</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><span> Home</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><span> Archives</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><span> Tags</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><span> Categories</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><span> About</span></a></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg" id="page-header"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><span class="site-name">今天是太阳雨</span></a><a class="nav-page-title" href="/"><span class="site-name">post</span><span class="site-name"><i class="fa-solid fa-circle-arrow-left"></i><span>  Back to Home</span></span></a></span><div id="menus"><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><span> Home</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><span> Archives</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><span> Tags</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><span> Categories</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><span> About</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="post-info"><h1 class="post-title">post</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">Created</span><time class="post-meta-date-created" datetime="2026-12-05T01:28:55.000Z" title="Created 2026-12-05 09:28:55">2026-12-05</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">Updated</span><time class="post-meta-date-updated" datetime="2026-12-05T12:45:27.229Z" title="Updated 2026-12-05 20:45:27">2026-12-05</time></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title=""><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">Post Views:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="container post-content" id="article-container"><h2 id="匿名函数"><a href="#匿名函数" class="headerlink" title="匿名函数"></a>匿名函数</h2><p>使用 <strong>lambda</strong> 来创建匿名函数</p>
+<p>意即不再使用 <strong>def</strong> 语句这样标准的形式定义一个函数。</p>
+<ul>
+<li><strong>lambda</strong> 只是一个表达式，函数体比 <strong>def</strong> 简单很多</li>
+</ul>
+<h3 id="语法"><a href="#语法" class="headerlink" title="语法"></a>语法</h3><p>eg.设置参数 a 加上 10:</p>
+<figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">x = <span class="keyword">lambda</span> a : a + <span class="number">10</span></span><br><span class="line"><span class="built_in">print</span>(x(<span class="number">5</span>))</span><br><span class="line">​```</span><br><span class="line"><span class="number">15</span></span><br><span class="line">​```</span><br></pre></td></tr></table></figure>
+
+<p>以下实例匿名函数设置两个参数：</p>
+<figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment"># 可写函数说明</span></span><br><span class="line"><span class="built_in">sum</span> = <span class="keyword">lambda</span> arg1, arg2: arg1+arg2</span><br><span class="line"><span class="comment">#调用sum函数</span></span><br><span class="line"><span class="built_in">print</span>(<span class="string">&quot;相加后的值为：&quot;</span>，<span class="built_in">sum</span>(<span class="number">10</span>,<span class="number">20</span>))</span><br><span class="line"><span class="built_in">print</span>(<span class="string">&quot;相加后的值为：&quot;</span>, <span class="built_in">sum</span>(<span class="number">20</span>,<span class="number">20</span>))</span><br><span class="line">​```</span><br><span class="line">相加后的值为 :  <span class="number">30</span></span><br><span class="line">相加后的值为 :  <span class="number">40</span></span><br><span class="line">​```</span><br></pre></td></tr></table></figure>
+
+<p>我们可以将匿名函数封装在一个函数内，这样可以使用同样的代码来创建多个匿名函数.以下实例将匿名函数封装在 myfunc 函数中，通过传入不同的参数来创建不同的匿名函数:</p>
+<figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">myfunc</span>(<span class="params">n</span>):</span><br><span class="line">    <span class="keyword">return</span> <span class="keyword">lambda</span> a : a * n</span><br><span class="line">mydoubler = myfunc(<span class="number">2</span>)<span class="comment"># 跑 `myfunc`，把 `n` 设成 2，返回 `lambda a : a * 2`，把这个函数交给 `mydoubler`。之后 `mydoubler(x)` 就是 x 乘以 2。</span></span><br><span class="line">mytripler = myfunc(<span class="number">3</span>)</span><br><span class="line"><span class="built_in">print</span>(mydoubler(<span class="number">11</span>))</span><br><span class="line"><span class="built_in">print</span>(mytripler(<span class="number">11</span>))</span><br><span class="line">​```</span><br><span class="line"><span class="number">22</span></span><br><span class="line"><span class="number">33</span></span><br><span class="line">​```</span><br></pre></td></tr></table></figure>
+
+<h2 id="return-语句"><a href="#return-语句" class="headerlink" title="return 语句"></a>return 语句</h2><p><strong>return [表达式]</strong> 语句用于退出函数，选择性地向调用方返回一个表达式。不带参数值的 return 语句返回 None。之前的例子都没有示范如何返回数值，以下实例演示了 return 语句的用法：</p>
+<figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">sum</span>(<span class="params">arg1,arg2</span>):</span><br><span class="line">    total = arg1+arg2</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;函数内：&quot;</span>，total)</span><br><span class="line">    <span class="keyword">return</span> total</span><br><span class="line"><span class="comment">#调用sum函数</span></span><br><span class="line">total = <span class="built_in">sum</span>(<span class="number">10</span>,<span class="number">20</span>)</span><br><span class="line"><span class="built_in">print</span>(<span class="string">&quot;函数外：&quot;</span>，total)</span><br><span class="line">​```</span><br><span class="line">函数内 :  <span class="number">30</span></span><br><span class="line">函数外 :  <span class="number">30</span></span><br><span class="line">​```</span><br></pre></td></tr></table></figure>
+
+<h2 id="强制位置参数"><a href="#强制位置参数" class="headerlink" title="强制位置参数"></a>强制位置参数</h2><p>新增了一个函数形参语法 &#x2F; 用来指明函数形参必须使用指定位置参数，不能使用关键字参数的形式。</p>
+<p>形参 a 和 b 必须使用指定位置参数，c 或 d 可以是位置形参或关键字形参，而 e 和 f 要求为关键字形参:</p>
+<figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">f</span>(<span class="params">a,b,/,c,d,*,e,f</span>):</span><br><span class="line">    <span class="built_in">print</span>(a,b,c,d,e,f)</span><br><span class="line">f(<span class="number">10</span>,<span class="number">20</span>,<span class="number">30</span>,d=<span class="number">40</span>,e=<span class="number">50</span>,f=<span class="number">60</span>)</span><br><span class="line"><span class="comment">#错误写法/f(10, b=20, c=30, d=40, e=50, f=60) b 不能使用关键字参数的形式f(10, 20, 30, 40, 50, f=60)  e 必须使用关键字参数的形式</span></span><br><span class="line">​```</span><br><span class="line"><span class="number">10</span> <span class="number">20</span> <span class="number">30</span> <span class="number">40</span> <span class="number">50</span> <span class="number">60</span></span><br><span class="line">​```</span><br></pre></td></tr></table></figure>
+
+<ul>
+<li><strong><code>/</code> 之前：<code>a, b</code></strong><code>/</code> 是【强制位置参数分界线】。<code>a</code>、<code>b</code><strong>只能用位置传，不能写 <code>a=xxx</code>、<code>b=xxx</code></strong>。 所以 <code>f(10, b=20, ...)</code> 报错，b 不能用关键字。</li>
+<li><strong><code>/</code> 和 <code>\*</code> 中间：<code>c, d</code></strong> 比较自由：既可以位置传，也可以关键字传。</li>
+<li><strong><code>\*</code> 之后：<code>e, f</code></strong><code>*</code> 是【强制关键字分界线】。<code>e</code>、<code>f</code><strong>必须写关键字 <code>e=...</code>、<code>f=...</code>，不能直接放位置值</strong>。 所以 <code>f(10,20,30,40,50,f=60)</code> 报错，<code>50</code> 给 e 是位置传参，不允许</li>
+</ul>
+<h1 id="lambda（匿名函数）"><a href="#lambda（匿名函数）" class="headerlink" title="lambda（匿名函数）"></a>lambda（匿名函数）</h1><p>定义：lambda 函数是一种小型、匿名的、内联函数，它可以具有任意数量的参数，但只能有一个表达式。lambda 函数通常用于编写简单的、单行的函数，通常在需要函数作为参数传递的情况下使用，例如在 map()、filter()、reduce() 等函数中。</p>
+<h5 id="lambda-函数特点"><a href="#lambda-函数特点" class="headerlink" title="lambda 函数特点"></a>lambda 函数特点</h5><ul>
+<li>lambda 函数是匿名的，它们没有函数名称，只能通过赋值给变量或作为参数传递给其他函数来使用。</li>
+<li>lambda 函数通常只包含一行代码，这使得它们适用于编写简单的函数。</li>
+</ul>
+<p>以下的 lambda 函数没有参数：</p>
+<figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">f = <span class="keyword">lambda</span>: <span class="string">&quot;Hello,world!&quot;</span></span><br><span class="line"><span class="built_in">print</span>(f()) <span class="comment"># 输出: Hello, world!</span></span><br></pre></td></tr></table></figure>
+
+<p>以下实例使用 lambda 创建匿名函数，设置一个函数参数 a，函数计算参数 a 加 10，并返回结果：</p>
+<figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">x = <span class="keyword">lambda</span> a : a + <span class="number">10</span></span><br><span class="line"><span class="built_in">print</span>(x(<span class="number">5</span>))<span class="comment">#输出：15</span></span><br></pre></td></tr></table></figure>
+
+<p>lambda 函数也可以设置多个参数，参数使用逗号 <strong>,</strong> 隔开：</p>
+<p>以下实例使用 lambda 创建匿名函数，函数参数 a 与 b 相乘，并返回结果：</p>
+<figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">x = <span class="keyword">lambda</span> a,b : a*b</span><br><span class="line"><span class="built_in">print</span>(x(<span class="number">5</span>,<span class="number">6</span>))<span class="comment">#输出：30</span></span><br></pre></td></tr></table></figure>
+
+<p>以下实例使用 lambda 创建匿名函数，函数参数 a、b 与 c 相加，并返回结果：</p>
+<figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">x = <span class="keyword">lambda</span> a,b,c : a+b+c</span><br><span class="line"><span class="built_in">print</span>(x(<span class="number">5</span>,<span class="number">6</span>,<span class="number">2</span>))<span class="comment">#输出：13</span></span><br></pre></td></tr></table></figure>
+
+<p>lambda 函数通常与内置函数如 map()、filter() 和 reduce() 一起使用，以便在集合上执行操作。例如：</p>
+<figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">numbers = [<span class="number">1</span>,<span class="number">2</span>,<span class="number">3</span>,<span class="number">4</span>,<span class="number">5</span>]</span><br><span class="line">squared = <span class="built_in">list</span>(<span class="built_in">map</span>(<span class="keyword">lambda</span> x: x**<span class="number">2</span>,numbers))</span><br><span class="line"><span class="built_in">print</span>(squared)<span class="comment">#输出：[1,4,9,16,25]</span></span><br></pre></td></tr></table></figure>
+
+<p>使用 lambda 函数与 filter() 一起，筛选偶数：</p>
+<figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">numbers = [<span class="number">1</span>,<span class="number">2</span>,<span class="number">3</span>,<span class="number">4</span>,<span class="number">5</span>,<span class="number">6</span>,<span class="number">7</span>,<span class="number">8</span>]</span><br><span class="line">even_numbers = <span class="built_in">list</span>(<span class="built_in">filter</span>(<span class="keyword">lambda</span> x: x % <span class="number">2</span>==<span class="number">0</span>,numbers))</span><br><span class="line"><span class="built_in">print</span>(even_numbers)<span class="comment">#输出：[2,4,6,8]</span></span><br></pre></td></tr></table></figure>
+
+<p>下面是一个使用 reduce() 和 lambda 表达式演示如何计算一个序列的累积乘积：</p>
+<figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">from</span> funtools <span class="keyword">import</span> reduce</span><br><span class="line">numbers = [<span class="number">1</span>,<span class="number">2</span>,<span class="number">3</span>,<span class="number">4</span>,<span class="number">5</span>]</span><br><span class="line"><span class="comment"># 使用 reduce() 和 lambda 函数计算乘积</span></span><br><span class="line">product = reduce(<span class="keyword">lambda</span> x,y:x*y,numbers)</span><br><span class="line"><span class="built_in">print</span>(product)<span class="comment">#120</span></span><br><span class="line">​```</span><br><span class="line">过程：</span><br><span class="line">- 一开始：`x = <span class="number">1</span>，y = <span class="number">2</span>` → `<span class="number">1</span> * <span class="number">2</span> = <span class="number">2</span>`</span><br><span class="line">- 上一轮结果作为新的 `x`，`y = <span class="number">3</span>` → `<span class="number">2</span> * <span class="number">3</span> = <span class="number">6</span>`</span><br><span class="line">- `x = <span class="number">6</span>，y = <span class="number">4</span>` → `<span class="number">6</span> * <span class="number">4</span> = <span class="number">24</span>`</span><br><span class="line">- `x = <span class="number">24</span>，y = <span class="number">5</span>` → `<span class="number">24</span> * <span class="number">5</span> = <span class="number">120</span>`</span><br><span class="line">​```</span><br></pre></td></tr></table></figure>
+
+<h1 id="装饰器"><a href="#装饰器" class="headerlink" title="装饰器"></a>装饰器</h1><p>装饰器（decorator）是 Python 中的一种高级功能，作用：</p>
+<p><strong>在不修改原函数代码的前提下，动态扩展函数或类的功能</strong>。</p>
+<p>装饰器通过 <strong>@decorator_name</strong> 语法应用在函数或方法定义之前。</p>
+<p>Python 还提供了一些内置装饰器，例如 <strong>@staticmethod</strong> 和 <strong>@classmethod</strong>。</p>
+<p><strong>常见应用场景：</strong></p>
+<ul>
+<li>**日志记录：**记录函数调用信息、参数和返回值</li>
+<li>**性能统计：**统计函数执行时间</li>
+<li>**权限控制：**限制函数访问权限</li>
+<li>**缓存：**缓存函数结果，提高性能</li>
+</ul>
+<h2 id="基本语法"><a href="#基本语法" class="headerlink" title="基本语法"></a>基本语法</h2><p>装饰器的核心思想是：<strong>用一个函数”包装”另一个函数</strong>。</p>
+<figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">decorator_funtion</span>(<span class="params">original_function</span>):</span><br><span class="line">    <span class="keyword">def</span> <span class="title function_">wrapper</span>(<span class="params">*args,**kwargs</span>):<span class="comment">#- `*args` → 位置参数 → 元组,- `**kwargs` → 关键字参数 → 字典</span></span><br><span class="line">    	<span class="comment">#调用前</span></span><br><span class="line">        <span class="built_in">print</span>(<span class="string">&quot;执行前&quot;</span>)</span><br><span class="line">        result = original_funtion(*args,**kwargs)<span class="comment">#这句才是把收到的参数传给原函数</span></span><br><span class="line">        <span class="comment">#调用后</span></span><br><span class="line">        <span class="built_in">print</span>(<span class="string">&quot;执行后&quot;</span>)</span><br><span class="line">        <span class="keyword">return</span> result</span><br><span class="line">    <span class="keyword">return</span> wrapper</span><br><span class="line"><span class="meta">@decorator_funtion</span></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">target_funtion</span>():</span><br><span class="line">	<span class="built_in">print</span>(<span class="string">&quot;原函数执行&quot;</span>)</span><br><span class="line">​```</span><br><span class="line">decorator_function：装饰器函数（接收原函数）</span><br><span class="line">wrapper：包装函数（真正被执行）</span><br><span class="line"><span class="meta">@decorator_function：等价于函数替换</span></span><br><span class="line">​```</span><br></pre></td></tr></table></figure>
+
+<h3 id="使用装饰器"><a href="#使用装饰器" class="headerlink" title="使用装饰器"></a>使用装饰器</h3><p>装饰器通过 <strong>@</strong> 语法糖应用在函数定义前</p>
+<figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">@time_logger</span></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">target_function</span>():</span><br><span class="line">    <span class="keyword">pass</span></span><br></pre></td></tr></table></figure>
+
+<p>等价于：</p>
+<figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">target_function</span>():</span><br><span class="line">    <span class="keyword">pass</span></span><br><span class="line">target_function = time_logger(target_function)</span><br></pre></td></tr></table></figure>
+
+<p>这种机制使我们可以在不修改原函数的情况下，统一添加功能（如日志、权限等）。</p>
+<figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">@my_decorator</span></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">say_hello</span>(<span class="params">name</span>):</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">f&quot;Hello <span class="subst">&#123;name&#125;</span>!&quot;</span>)</span><br><span class="line"></span><br><span class="line">say_hello(<span class="string">&quot;小明&quot;</span>)</span><br><span class="line"><span class="comment">#这种写法是错的，因为这个wrapper()是空的，不能接收参数</span></span><br><span class="line"></span><br></pre></td></tr></table></figure>
+
+<h3 id="带参数的装饰器"><a href="#带参数的装饰器" class="headerlink" title="带参数的装饰器"></a>带参数的装饰器</h3><figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">my_decorator</span>(<span class="params">func</span>):</span><br><span class="line">    <span class="keyword">def</span> <span class="title function_">wrapper</span>(<span class="params">*args, **kwargs</span>):</span><br><span class="line">        <span class="built_in">print</span>(<span class="string">&quot;函数执行前&quot;</span>)<span class="comment">#这个是写死的，不随wrapper而变</span></span><br><span class="line">        func(*args, **kwargs)</span><br><span class="line">        <span class="built_in">print</span>(<span class="string">&quot;函数执行后&quot;</span>)</span><br><span class="line">    <span class="keyword">return</span> wrapper</span><br><span class="line"></span><br><span class="line"><span class="meta">@my_decorator</span></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">say_hello</span>(<span class="params">name</span>):</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">f&quot;Hello <span class="subst">&#123;name&#125;</span>!&quot;</span>)</span><br><span class="line">say_hello(<span class="string">&quot;小明&quot;</span>)</span><br><span class="line">​```</span><br><span class="line">函数执行前</span><br><span class="line">Hello 小明!</span><br><span class="line">函数执行后</span><br><span class="line">​```</span><br></pre></td></tr></table></figure>
+
+<h2 id="类装饰器"><a href="#类装饰器" class="headerlink" title="类装饰器"></a>类装饰器</h2><figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">log_class</span>(<span class="params">cls</span>):</span><br><span class="line">    <span class="keyword">class</span> <span class="title class_">Wrapper</span>:</span><br><span class="line">        def__init__(<span class="variable language_">self</span>,*args,**kwargs):</span><br><span class="line">            <span class="variable language_">self</span>.wrapped = cls(*args,**kwargs)</span><br><span class="line">        <span class="keyword">def</span> <span class="title function_">__getattr__</span>(<span class="params">self,name</span>):</span><br><span class="line">            <span class="keyword">return</span> <span class="built_in">getattr</span>(<span class="variable language_">self</span>.wrapped,name)</span><br><span class="line">        <span class="keyword">def</span> <span class="title function_">display</span>(<span class="params">self</span>):</span><br><span class="line">            <span class="built_in">print</span>(<span class="string">&quot;调用前&quot;</span>)</span><br><span class="line">            <span class="variable language_">self</span>.wrapped.display()</span><br><span class="line">            <span class="built_in">print</span>(<span class="string">&quot;调用后&quot;</span>)</span><br><span class="line">	<span class="keyword">return</span> Wrapper</span><br><span class="line"><span class="meta">@log_class</span><span class="comment">#等价于//MyClass = log_class(MyClass)//- `log_class` 拿到你原来写的 `MyClass`（放到参数 `cls`）- 函数里面定义了一个新类，名字叫 `Wrapper`- 最后 `return Wrapper`- 于是，现在名字 `MyClass` 指向这个新的 `Wrapper`，不再是你原来写的那个类了</span></span><br><span class="line"><span class="keyword">class</span> <span class="title class_">Myclass</span>:</span><br><span class="line">    <span class="keyword">def</span> <span class="title function_">display</span>(<span class="params">self</span>):</span><br><span class="line">		<span class="built_in">print</span>(<span class="string">&quot;原方法&quot;</span>)</span><br><span class="line">obj = MyClass()</span><br><span class="line">obj.display()</span><br><span class="line">​```</span><br><span class="line">- 原版 `MyClass`：一个人，只会说 “原方法”</span><br><span class="line">- `Wrapper`：一件外套，套在这个人外面</span><br><span class="line">- 外套自己定义了一个 display：开口前先说 “调用前”，让里面的人说话，说完再说 “调用后”</span><br><span class="line">- `__getattr__`：外套没有的动作，直接让里面的人做</span><br><span class="line"></span><br><span class="line">外套没有改掉里面那个人本身，只是加了一层包装。</span><br><span class="line">​```</span><br></pre></td></tr></table></figure>
+
+<h3 id="类形式的类装饰器"><a href="#类形式的类装饰器" class="headerlink" title="类形式的类装饰器"></a>类形式的类装饰器</h3><figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">class</span> <span class="title class_">SingletonDecorator</span>:</span><br><span class="line">    def__init__(<span class="variable language_">self</span>,cls):</span><br><span class="line">        <span class="variable language_">self</span>.cls = cls</span><br><span class="line">        <span class="variable language_">self</span>.instance = <span class="literal">None</span></span><br><span class="line">    <span class="keyword">def</span> <span class="title function_">__call__</span>(<span class="params">self,*args,**kwargs</span>):</span><br><span class="line">        <span class="keyword">if</span> <span class="variable language_">self</span>.instance <span class="keyword">is</span> <span class="literal">None</span>:</span><br><span class="line">            <span class="variable language_">self</span>.instance = <span class="variable language_">self</span>.cls(*args,**kwargs)</span><br><span class="line">        <span class="keyword">return</span> <span class="variable language_">self</span>.instance</span><br><span class="line"><span class="meta">@SingletonDecorator</span></span><br><span class="line"><span class="keyword">class</span> <span class="title class_">Database</span>:</span><br><span class="line">    <span class="keyword">def</span> <span class="title function_">__init__</span>(<span class="params">self</span>):</span><br><span class="line">        <span class="built_in">print</span>(<span class="string">&quot;初始化&quot;</span>)</span><br><span class="line"></span><br><span class="line">db1 = Database()<span class="comment">#`Database` 现在是一个对象，后面加括号 → 触发 `__call__`</span></span><br><span class="line">db2 = Database()</span><br><span class="line"><span class="built_in">print</span>(db1 <span class="keyword">is</span> db2)<span class="comment"># `is` 判断是不是同一个内存对象，结果：`True`</span></span><br><span class="line">​```</span><br><span class="line">输出</span><br><span class="line">初始化</span><br><span class="line">Ture</span><br><span class="line">​```</span><br></pre></td></tr></table></figure>
+
+<h2 id="内置装饰器"><a href="#内置装饰器" class="headerlink" title="内置装饰器"></a>内置装饰器</h2><p>常用内置装饰器：</p>
+<ol>
+<li><strong>@staticmethod</strong>：定义静态方法</li>
+<li><strong>@classmethod</strong>：定义类方法</li>
+<li><strong>@property</strong>：将方法变为属性</li>
+</ol>
+<figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">class</span> <span class="title class_">MyClass</span>:</span><br><span class="line"><span class="meta">    @staticmethod():</span></span><br><span class="line">    <span class="keyword">def</span> <span class="title function_">static_methmod</span>():</span><br><span class="line">    	<span class="built_in">print</span>(<span class="string">&quot;静态方法&quot;</span>)<span class="comment"># 不需要 `self`，也不需要 `cls`</span></span><br><span class="line">    </span><br><span class="line"><span class="meta">    @classmethod</span></span><br><span class="line">    <span class="keyword">def</span> <span class="title function_">class_method</span>(<span class="params">cls</span>):</span><br><span class="line">        <span class="built_in">print</span>(cls.__name__)<span class="comment">#第一个参数约定叫 `cls`，代表这个类本身,不能直接访问实例的 `self`.</span></span><br><span class="line"></span><br><span class="line"><span class="meta">    @property</span></span><br><span class="line">    <span class="keyword">def</span> <span class="title function_">name</span>(<span class="params">self</span>):</span><br><span class="line">        <span class="keyword">return</span> <span class="variable language_">self</span>._name</span><br><span class="line"></span><br><span class="line"><span class="meta">    @name.setter</span></span><br><span class="line">    <span class="keyword">def</span> <span class="title function_">name</span>(<span class="params">self, value</span>):</span><br><span class="line">        <span class="variable language_">self</span>._name = value</span><br><span class="line">​```</span><br><span class="line"><span class="meta">@property + @xxx.setter 属性装饰器</span></span><br><span class="line">作用：把方法伪装成属性，用起来像普通变量，但是可以控制读取和赋值逻辑- `<span class="built_in">property</span>`：是 “读”，`obj.name` 触发这个方法；</span><br><span class="line">- `@name.setter`：是 “写”，`obj.name = <span class="string">&quot;abc&quot;</span>` 触发这个方法</span><br><span class="line">​```</span><br><span class="line">    </span><br></pre></td></tr></table></figure>
+
+<h2 id="多个装饰器的堆叠"><a href="#多个装饰器的堆叠" class="headerlink" title="多个装饰器的堆叠"></a>多个装饰器的堆叠</h2><p>多个装饰器在<strong>定义阶段从下到上依次包裹函数</strong>，<strong>调用阶段从上到下依次执行</strong>：</p>
+<figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">decorator1</span>(<span class="params">func</span>):</span><br><span class="line">    <span class="keyword">def</span> <span class="title function_">wrapper</span>():</span><br><span class="line">        <span class="built_in">print</span>(<span class="string">&quot;Decorator 1&quot;</span>)</span><br><span class="line">        func()</span><br><span class="line">    <span class="keyword">return</span> wrapper</span><br><span class="line"><span class="keyword">def</span> <span class="title function_">decorator2</span>(<span class="params">func</span>):</span><br><span class="line">    <span class="keyword">def</span> <span class="title function_">wrapper</span>():</span><br><span class="line">        <span class="built_in">print</span>(<span class="string">&quot;Decorator 2&quot;</span>)</span><br><span class="line">        func()</span><br><span class="line">    <span class="keyword">return</span> wrapper</span><br><span class="line"></span><br><span class="line"><span class="meta">@decorator1</span></span><br><span class="line"><span class="meta">@decorator2</span></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">say_hello</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;Hello!&quot;</span>)<span class="comment">#say_hello = decorator1(decorator2(say_hello))</span></span><br><span class="line"><span class="comment"># 包装顺序：先 `decorator2` 包住 `func`，再用 `decorator1` 包住前面的结果 → 由下往上包装。</span></span><br><span class="line">say_hello()</span><br><span class="line">​```</span><br><span class="line">Decorator <span class="number">1</span></span><br><span class="line">Decorator <span class="number">2</span></span><br><span class="line">Hello!</span><br><span class="line">​```</span><br></pre></td></tr></table></figure>
+
+<p>eg.</p>
+<figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">decorator1</span>(<span class="params">func</span>):</span><br><span class="line">    <span class="keyword">def</span> <span class="title function_">wrapper</span>():</span><br><span class="line">        <span class="built_in">print</span>(<span class="string">&quot;1 前&quot;</span>)</span><br><span class="line">        func()</span><br><span class="line">        <span class="built_in">print</span>(<span class="string">&quot;1 后&quot;</span>)</span><br><span class="line">    <span class="keyword">return</span> wrapper</span><br><span class="line"></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">decorator2</span>(<span class="params">func</span>):</span><br><span class="line">    <span class="keyword">def</span> <span class="title function_">wrapper</span>():</span><br><span class="line">        <span class="built_in">print</span>(<span class="string">&quot;2 前&quot;</span>)</span><br><span class="line">        func()</span><br><span class="line">        <span class="built_in">print</span>(<span class="string">&quot;2 后&quot;</span>)</span><br><span class="line">    <span class="keyword">return</span> wrapper</span><br><span class="line"></span><br><span class="line"><span class="meta">@decorator1</span></span><br><span class="line"><span class="meta">@decorator2</span></span><br><span class="line"><span class="keyword">def</span> <span class="title function_">func</span>():</span><br><span class="line">    <span class="built_in">print</span>(<span class="string">&quot;原函数&quot;</span>)</span><br><span class="line"></span><br><span class="line">func()</span><br><span class="line">​```</span><br><span class="line">输出</span><br><span class="line"><span class="number">1</span> 前</span><br><span class="line"><span class="number">2</span> 前</span><br><span class="line">原函数</span><br><span class="line"><span class="number">2</span> 后</span><br><span class="line"><span class="number">1</span> 后</span><br><span class="line">口诀：**下包上，上先跑；外层先入场，外层最后离场。**</span><br><span class="line">​```</span><br></pre></td></tr></table></figure>
+
+<h1 id="数据结构"><a href="#数据结构" class="headerlink" title="数据结构"></a>数据结构</h1><h2 id="列表"><a href="#列表" class="headerlink" title="列表"></a>列表</h2><p>列表是可变的，这是它区别于字符串和元组的最重要的特点，一句话概括即：列表可以修改，而字符串和元组不能。</p>
+<p>![](C:\Users\王诗源\Desktop\截图\屏幕截图 2026-12-05 151140.png)</p>
+<p>![屏幕截图 2026-12-05 151243](C:\Users\王诗源\Desktop\截图\屏幕截图 2026-12-05 151243.png)</p>
+<h2 id="将列表当做栈使用"><a href="#将列表当做栈使用" class="headerlink" title="将列表当做栈使用"></a>将列表当做栈使用</h2><p>栈是一种后进先出（LIFO, Last-In-First-Out）数据结构，意味着最后添加的元素最先被移除。列表提供了一些方法，使其非常适合用于栈操作，特别是 <strong>append()</strong> 和 <strong>pop()</strong> 方法.</p>
+<h3 id="栈操作"><a href="#栈操作" class="headerlink" title="栈操作"></a>栈操作</h3><ul>
+<li><strong>压入（Push）</strong>: 将一个元素添加到栈的顶端。</li>
+<li><strong>弹出（Pop）</strong>: 移除并返回栈顶元素。</li>
+<li><strong>查看栈顶元素（Peek&#x2F;Top）</strong>: 返回栈顶元素而不移除它。</li>
+<li><strong>检查是否为空（IsEmpty）</strong>: 检查栈是否为空。</li>
+<li><strong>获取栈的大小（Size）</strong>: 获取栈中元素的数量。</li>
+</ul>
+<h3 id="1、创建一个空栈"><a href="#1、创建一个空栈" class="headerlink" title="1、创建一个空栈"></a>1、创建一个空栈</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">stack = []</span><br></pre></td></tr></table></figure>
+
+
+
+<h3 id="2、压入（Push）操作"><a href="#2、压入（Push）操作" class="headerlink" title="2、压入（Push）操作"></a>2、压入（Push）操作</h3><p>使用 append() 方法将元素添加到栈的顶端：</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">stack.append(1)</span><br><span class="line">stack.append(2)</span><br><span class="line">stack.append(3)</span><br><span class="line">print(stack)  # 输出: [1, 2, 3]</span><br></pre></td></tr></table></figure>
+
+
+
+<h3 id="3、弹出（Pop）操作"><a href="#3、弹出（Pop）操作" class="headerlink" title="3、弹出（Pop）操作"></a>3、弹出（Pop）操作</h3><p>使用 pop() 方法移除并返回栈顶元素：</p>
+<figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">stack = [<span class="number">1</span>,<span class="number">2</span>,<span class="number">3</span>]</span><br><span class="line">top_element = stack.pop()</span><br><span class="line"><span class="built_in">print</span>(top_element)  <span class="comment"># 输出: 3 `stack.pop()`：取出列表最后一个元素，也就是 `3`，并且这个元素会被删掉，再把取出来的 `3` 赋值给变量 `top_element`</span></span><br><span class="line"><span class="built_in">print</span>(stack)        <span class="comment"># 输出: [1, 2]</span></span><br></pre></td></tr></table></figure>
+
+
+
+<h3 id="4、查看栈顶元素（Peek-Top）"><a href="#4、查看栈顶元素（Peek-Top）" class="headerlink" title="4、查看栈顶元素（Peek&#x2F;Top）"></a>4、查看栈顶元素（Peek&#x2F;Top）</h3><p>直接访问列表的最后一个元素（不移除）：</p>
+<figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">stack = [<span class="number">1</span>, <span class="number">2</span>]</span><br><span class="line">top_element = stack[-<span class="number">1</span>]<span class="comment"># 只是读取最后一个元素（栈顶），不会删掉它</span></span><br><span class="line"><span class="built_in">print</span>(top_element)  <span class="comment"># 输出: 2</span></span><br><span class="line"><span class="built_in">print</span>(stack)        <span class="comment"># 输出: [1, 2]</span></span><br></pre></td></tr></table></figure>
+
+
+
+<h3 id="5、检查是否为空（IsEmpty）"><a href="#5、检查是否为空（IsEmpty）" class="headerlink" title="5、检查是否为空（IsEmpty）"></a>5、检查是否为空（IsEmpty）</h3><figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">is_empty = <span class="built_in">len</span>(stack) == <span class="number">0</span></span><br><span class="line"><span class="built_in">print</span>(is_empty)  <span class="comment"># 输出: False</span></span><br></pre></td></tr></table></figure>
+
+
+
+<h3 id="6、获取栈的大小（Size）"><a href="#6、获取栈的大小（Size）" class="headerlink" title="6、获取栈的大小（Size）"></a>6、获取栈的大小（Size）</h3><figure class="highlight python"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">stack = [<span class="number">1</span>, <span class="number">2</span>]</span><br><span class="line">size = <span class="built_in">len</span>(stack)</span><br><span class="line"><span class="built_in">print</span>(size)  <span class="comment"># 输出: 2</span></span><br></pre></td></tr></table></figure>
+
+<h2 id="将列表当作队列使用"><a href="#将列表当作队列使用" class="headerlink" title="将列表当作队列使用"></a>将列表当作队列使用</h2><p>使用列表时，如果频繁地在列表的开头插入或删除元素，性能会受到影响，因为这些操作的时间复杂度是 O(n)。为了解决这个问题，Python 提供了 collections.deque，它是双端队列，可以在两端高效地添加和删除元素。</p>
+</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta"><i class="fas fa-circle-user fa-fw"></i>Author: </span><span class="post-copyright-info"><a href="https://suya7777777.github.io">sylvia</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta"><i class="fas fa-square-arrow-up-right fa-fw"></i>Link: </span><span class="post-copyright-info"><a href="https://suya7777777.github.io/2026/12/05/python5/">https://suya7777777.github.io/2026/12/05/python5/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta"><i class="fas fa-circle-exclamation fa-fw"></i>Copyright Notice: </span><span class="post-copyright-info">All articles on this blog are licensed under <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> unless otherwise stated.</span></div></div><div class="tag_share"><div class="post-share"><div class="social-share" data-image="/img/avatar.png" data-sites="facebook,x,wechat,weibo,qq"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/js/social-share.min.js" defer></script></div></div><nav class="pagination-post" id="pagination"><a class="pagination-related full-width" href="/2026/12/03/python4/" title="python4"><div class="cover" style="background: var(--default-bg-color)"></div><div class="info text-right"><div class="info-1"><div class="info-item-1">Next</div><div class="info-item-2">python4</div></div><div class="info-2"><div class="info-item-1">Python with 关键字传统资源管理的问题123456file = open(&#x27;example.txt&#x27;,&#x27;r&#x27;)#&#x27;r&#x27;：跟门卫说，我只是进去看一看（只读，不许改东西）try:    content = file.read()#.read()：进去之后，把里面的文字抄出来给你    #处理文件内容finally:    file.close()  基本形式:with expression [as variable]: 12345678with 东西 as 变量:    里面的代码​```1. 这个 “东西” 提前约定好了两件事：**进去之前要干什么、出来之后要干什么**（就是 `__enter__` 和 `__exit__`）。2. 走到 `with`，先跑【进去之前】的动作，它产出一个东西，交给 `as` 后面的变量。3. 然后跑缩进里面那一段代码。4. **不管里面代码顺利跑完，还是半路报错炸了，一定会去跑【出来之后】的清理动作**。​```     expression 返回一个支持上下文管理协议的对象 a...</div></div></div></a></nav></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/avatar.png" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info-name">sylvia</div><div class="author-info-description">CTF & Linux 学习笔记</div><div class="site-data"><a href="/archives/"><div class="headline">Articles</div><div class="length-num">8</div></a><a href="/tags/"><div class="headline">Tags</div><div class="length-num">2</div></a><a href="/categories/"><div class="headline">Categories</div><div class="length-num">0</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/suya7777777"><i class="fab fa-github"></i><span>Github</span></a></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>Announcement</span></div><div class="announcement_content">This is my Blog</div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>Contents</span><span class="toc-percentage"></span></div><div class="toc-content is-expand"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%8C%BF%E5%90%8D%E5%87%BD%E6%95%B0"><span class="toc-text">匿名函数</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%AF%AD%E6%B3%95"><span class="toc-text">语法</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#return-%E8%AF%AD%E5%8F%A5"><span class="toc-text">return 语句</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%BC%BA%E5%88%B6%E4%BD%8D%E7%BD%AE%E5%8F%82%E6%95%B0"><span class="toc-text">强制位置参数</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#lambda%EF%BC%88%E5%8C%BF%E5%90%8D%E5%87%BD%E6%95%B0%EF%BC%89"><span class="toc-text">lambda（匿名函数）</span></a><ol class="toc-child"><li class="toc-item toc-level-5"><a class="toc-link" href="#lambda-%E5%87%BD%E6%95%B0%E7%89%B9%E7%82%B9"><span class="toc-text">lambda 函数特点</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E8%A3%85%E9%A5%B0%E5%99%A8"><span class="toc-text">装饰器</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%9F%BA%E6%9C%AC%E8%AF%AD%E6%B3%95"><span class="toc-text">基本语法</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BD%BF%E7%94%A8%E8%A3%85%E9%A5%B0%E5%99%A8"><span class="toc-text">使用装饰器</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%B8%A6%E5%8F%82%E6%95%B0%E7%9A%84%E8%A3%85%E9%A5%B0%E5%99%A8"><span class="toc-text">带参数的装饰器</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%B1%BB%E8%A3%85%E9%A5%B0%E5%99%A8"><span class="toc-text">类装饰器</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%B1%BB%E5%BD%A2%E5%BC%8F%E7%9A%84%E7%B1%BB%E8%A3%85%E9%A5%B0%E5%99%A8"><span class="toc-text">类形式的类装饰器</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%86%85%E7%BD%AE%E8%A3%85%E9%A5%B0%E5%99%A8"><span class="toc-text">内置装饰器</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%A4%9A%E4%B8%AA%E8%A3%85%E9%A5%B0%E5%99%A8%E7%9A%84%E5%A0%86%E5%8F%A0"><span class="toc-text">多个装饰器的堆叠</span></a></li></ol></li><li class="toc-item toc-level-1"><a class="toc-link" href="#%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84"><span class="toc-text">数据结构</span></a><ol class="toc-child"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%88%97%E8%A1%A8"><span class="toc-text">列表</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%B0%86%E5%88%97%E8%A1%A8%E5%BD%93%E5%81%9A%E6%A0%88%E4%BD%BF%E7%94%A8"><span class="toc-text">将列表当做栈使用</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%A0%88%E6%93%8D%E4%BD%9C"><span class="toc-text">栈操作</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#1%E3%80%81%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AA%E7%A9%BA%E6%A0%88"><span class="toc-text">1、创建一个空栈</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2%E3%80%81%E5%8E%8B%E5%85%A5%EF%BC%88Push%EF%BC%89%E6%93%8D%E4%BD%9C"><span class="toc-text">2、压入（Push）操作</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3%E3%80%81%E5%BC%B9%E5%87%BA%EF%BC%88Pop%EF%BC%89%E6%93%8D%E4%BD%9C"><span class="toc-text">3、弹出（Pop）操作</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#4%E3%80%81%E6%9F%A5%E7%9C%8B%E6%A0%88%E9%A1%B6%E5%85%83%E7%B4%A0%EF%BC%88Peek-Top%EF%BC%89"><span class="toc-text">4、查看栈顶元素（Peek&#x2F;Top）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5%E3%80%81%E6%A3%80%E6%9F%A5%E6%98%AF%E5%90%A6%E4%B8%BA%E7%A9%BA%EF%BC%88IsEmpty%EF%BC%89"><span class="toc-text">5、检查是否为空（IsEmpty）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#6%E3%80%81%E8%8E%B7%E5%8F%96%E6%A0%88%E7%9A%84%E5%A4%A7%E5%B0%8F%EF%BC%88Size%EF%BC%89"><span class="toc-text">6、获取栈的大小（Size）</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%B0%86%E5%88%97%E8%A1%A8%E5%BD%93%E4%BD%9C%E9%98%9F%E5%88%97%E4%BD%BF%E7%94%A8"><span class="toc-text">将列表当作队列使用</span></a></li></ol></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>Recent Posts</span></div><div class="aside-list"><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/12/05/python5/" title="post">post</a><time datetime="2026-12-05T01:28:55.000Z" title="Created 2026-12-05 09:28:55">2026-12-05</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/12/03/python4/" title="python4">python4</a><time datetime="2026-12-03T13:40:18.000Z" title="Created 2026-12-03 21:40:18">2026-12-03</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/12/02/python3/" title="python3">python3</a><time datetime="2026-12-02T01:25:24.000Z" title="Created 2026-12-02 09:25:24">2026-12-02</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/12/01/python1/" title="python1">python1</a><time datetime="2026-12-01T14:03:20.000Z" title="Created 2026-12-01 22:03:20">2026-12-01</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/11/30/python2/" title="python2">python2</a><time datetime="2026-11-30T08:56:56.000Z" title="Created 2026-11-30 16:56:56">2026-11-30</time></div></div></div></div></div></div></main><footer id="footer"><div class="footer-other"><div class="footer-copyright"><span class="framework-info"><span>Framework </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 8.1.2</a><span class="footer-separator">|</span><span>Theme </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.7.2</a></span></div><div class="footer_custom_text"><a target="_blank" rel="noopener" href="https://github.com/suya7777777">CTF & Linux Notes</a></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="Reading Mode"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="Toggle Between Light and Dark Mode"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="Toggle Between Single-column and Double-column"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="Settings"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="Table of Contents"><i class="fas fa-list-ul"></i></button><button id="go-up" type="button" title="Back to Top"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js?v=5.7.2"></script><script src="/js/main.js?v=5.7.2"></script><script src="https://cdn.jsdelivr.net/npm/vanilla-lazyload@19.1.3/dist/lazyload.iife.min.js"></script><div class="js-pjax"></div><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div></body></html>
